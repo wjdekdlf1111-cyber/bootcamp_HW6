@@ -93,7 +93,7 @@ st.markdown("""
 
 try:
     # 데이터 로드
-    df = load_data('C:/Users/admin/OneDrive/바탕 화면/`26년 AI 공부/부트캠프/6주차/Liam 강사님 _강의자료_메타코드M/streamlit/sunspots.csv')
+    df = load_data('sunspots.csv')
 
     # 필터링된 데이터 - 전체 데이터 사용
     filtered_df = df
@@ -110,3 +110,4 @@ except Exception as e:
     st.error(f"오류가 발생했습니다: {e}")
 
     st.info("데이터 파일의 구조를 확인해주세요. 'data/sunspots.csv' 파일이 존재하고 'YEAR'와 'SUNACTIVITY' 컬럼이 있어야 합니다.")
+
