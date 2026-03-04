@@ -2,6 +2,8 @@
 # 4) Streamlit 배포
 # sunspots.csv 파일이 에디터 폴더의 data/아래에 있어야 합니다.
 # --------------------------------------------
+import matplotlib
+matplotlib.use("Agg")
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -106,4 +108,5 @@ try:
 
 except Exception as e:
     st.error(f"오류가 발생했습니다: {e}")
+
     st.info("데이터 파일의 구조를 확인해주세요. 'data/sunspots.csv' 파일이 존재하고 'YEAR'와 'SUNACTIVITY' 컬럼이 있어야 합니다.")
